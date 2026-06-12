@@ -1,2 +1,4 @@
 # gitaction
-trying github action and yml 
+trying github action and yml
+and learning django
+
